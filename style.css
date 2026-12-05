@@ -79,11 +79,12 @@ footer.site .cols{display:flex;flex-wrap:wrap;gap:18px;margin-bottom:10px}
 .offer{background:linear-gradient(180deg,#17291f,#131e27);border:1px solid #2f6f4b;border-radius:12px;padding:12px 14px;margin:0 0 18px;font-size:14.5px;color:#d9efe2}
 .offer b{color:#8ff0b6}
 .pricelist{list-style:none;padding:0;margin:0}
-.pricelist li{display:flex;flex-wrap:wrap;align-items:center;gap:8px;justify-content:space-between;padding:11px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+.pricelist li{display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:10px;padding:11px 0;border-bottom:1px solid var(--line);font-size:14.5px}
 .pricelist li:last-child{border-bottom:0}
-.pricelist .lbl{flex:1 1 190px;color:#d3dfea}
+.pricelist .lbl{color:#d3dfea}
 .pricelist .amt{white-space:nowrap;font-weight:700;color:#8ff0b6}
+.pricelist .amt .unit{color:var(--muted);font-size:12.5px;font-weight:600}
 .pricelist .amt .was{font-weight:600}
-.pricelist .btn{padding:7px 12px;font-size:13px}
+.pricelist .btn{padding:7px 12px;font-size:13px;white-space:nowrap}
 .wa-fixed{position:fixed;left:14px;bottom:14px;z-index:30;background:var(--green);color:var(--ink);border-radius:99px;padding:12px 16px;font-weight:700;text-decoration:none;font-size:14px;box-shadow:0 6px 20px rgba(0,0,0,.35)}
 @media(min-width:760px){.wa-fixed{display:none}}
