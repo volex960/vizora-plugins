@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://volex960.github.io/vizora-plugins/sitemap.xml
